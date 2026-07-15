@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap');
+
+:root {
+  --primary:   #1D9E75;
+  --primary-d: #159060;
+  --primary-l: #E1F5EE;
+  --dark:      #0D0D0D;
+  --dark2:     #1A1A2E;
+  --gray:      #6B7280;
+  --light:     #F8FAFC;
+  --white:     #FFFFFF;
+  --border:    #E5E7EB;
+  --red:       #A32D2D;
+  --red-l:     #FCEBEB;
+  --blue:      #185FA5;
+  --purple:    #534AB7;
+  --amber:     #BA7517;
+  --code-bg:   #1E1E2E;
+  --code-text: #CDD6F4;
+  --font:      'Poppins', sans-serif;
+  --mono:      'Fira Code', monospace;
+}
+
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font);
+  background:  var(--light);
+  color:       var(--dark);
+  line-height: 1.6;
+}
+
+@keyframes fadeIn {
+  from { opacity:0; transform:translateY(8px); }
+  to   { opacity:1; transform:translateY(0); }
+}
+@keyframes shake {
+  0%,100% { transform: translateX(0); }
+  20%,60% { transform: translateX(-6px); }
+  40%,80% { transform: translateX(6px); }
+}
